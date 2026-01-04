@@ -1,0 +1,12 @@
+# Airflow runtime files
+logs/
+output/
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+
+# Virtual env
+venv/
+.env
